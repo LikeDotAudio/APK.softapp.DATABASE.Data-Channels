@@ -12,4 +12,4 @@ Is `DATABASE.Data-Channels` deployed? Written by `.apk.scripts/smoke.py` from th
 
 Re-run: `python3 .apk.scripts/smoke.py PODS/POD.THIN/Softapps/DATABASE/DATABASE.Data-Channels`
 
-<!-- smoke:sig d42cd625188b since 2026-10-30 12:51 EDT -->
+<!-- smoke:sig 8ba66e6b2f30 since 2026-10-30 12:51 EDT -->
