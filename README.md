@@ -17,12 +17,12 @@
 A manifest that points at one screen of the Scanalyzer web app (`PODS/POD.THIN/Softapps/SCANALYZER_SUITE/SCANALYZER.Like.audio/Web_Front`). There is no source here.
 
 ### What the route actually opens
-The Scanalyzer picks its tab from the URL hash, and only these ids are tabs (`Web_Front/src/App.tsx`, `TAB_IDS`): `scanalyze`, `cloud`, `faceball`, `stats`, `groups`, `examiner`, `favorites`, `extractor`, `rename`. **`devices` is not one of them**, so `tabFromHash()` falls back and this route opens the **Scanalyze** tab. `?solo=1` hides the Scanalyzer's own header and tab strip (`Web_Front/src/soloWindow.ts`).
+The Scanalyzer picks its tab from the URL hash (`Web_Front/src/App.tsx`, `TAB_IDS` and `tabFromHash()`), and `devices` is one of its tabs, so this route opens the **DEVICES** tab (`components/DevicesTab/DevicesTab.tsx`, which reads `Web_Front/src/devices.ts` — the OS's `GET /api/devices`, falling back to the committed `system/trees/Discovered.json`). `?solo=1` hides the Scanalyzer's own header and tab strip (`Web_Front/src/soloWindow.ts`). Until the Scanalyzer's `f556eaf` ("every screen can be opened") `devices` was not a tab and the route opened Scanalyze.
 
-`Web_Front/src/devices.ts` — a reader of the OS's `GET /api/devices` with a fallback to the committed `system/trees/Discovered.json` — exists, but nothing imports it.
+That is the same screen, by the same URL, as the OS's own display `Scanalyzer_Devices` (`PODS/POD.THIN/OS/Scanalyzer Devices/display.json`). This manifest opens the Devices screen under another name; nothing here is a data-channel router.
 
 ### How the OS sees this folder
-* The OS display list (`PODS/POD.THIN/OS/system/displays.json`) has no `Scanalyzer_DataChannels` entry; the displays it lists come from `PODS/POD.THIN/OS/*/display.json`, and there is none for this id.
+* The OS display list (`PODS/POD.THIN/OS/system/displays.json`) has no `Scanalyzer_DataChannels` entry; the displays it lists come from `PODS/POD.THIN/OS/*/display.json`, and there is none for this id. The window for this route is `Scanalyzer_Devices`; an OS display for a router no code builds would describe something that is not there.
 * The Softapps walker (`PODS/POD.THIN/WEB.OsApi/SRC/server.py`, `walk_project()`) reads `entry`, `tech`, `name`, `icon`, `description`, `stage`, `role`, `feeds` from a Softapp's `display.json`. This one has no `entry` and the folder has no page, so it would be listed as a **folder** app; `app`, `kind`, `arraysIn`, `dataOut` and `dataChannels` are not read by either reader. The generated `OS/system/project-apps.json` (2026-10-26) does not list it.
 
 ---
