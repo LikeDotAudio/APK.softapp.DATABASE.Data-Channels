@@ -27,4 +27,4 @@ Score key: 3 meets the standard · 2 minor gaps · 1 significant gaps · 0 absen
 2. **Resolved — inbound symlink.** `SCANALYZER.Like.audio/02_DATABASES/DATABASE.Data-Channels` still points at this folder, so the Scanalyzer tree shows a retired entry. Removed by SCANALYZER.Like.audio on 2026-10-30.
 
 ## From the SDK/contracts audit
-- **CC-06 / PR-04 wiki stale since the retire commit** — open: regenerating the wiki is `.apk.scripts/wiki.py`, which the remediation coordinator runs for every repo (agents are told not to); nothing else in this repo is stale.
+- **CC-06 / PR-04 wiki stale since the retire commit** — resolved: the wiki was regenerated in commit `37ecb23`.
