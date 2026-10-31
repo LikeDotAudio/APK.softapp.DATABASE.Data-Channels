@@ -25,3 +25,6 @@ Score key: 3 meets the standard · 2 minor gaps · 1 significant gaps · 0 absen
 ## Findings
 1. **Good: a clean retirement.** [README](../../README.md) names the decision, the successor (`PODS/POD.THIN/OS/Scanalyzer Devices/display.json`), the real hand-off mechanism (`postMessage {apkos: 'scanalyzer'}`) and the last live commit.
 2. **Dangling inbound symlink.** `SCANALYZER.Like.audio/02_DATABASES/DATABASE.Data-Channels` still points at this folder, so the Scanalyzer tree shows a retired entry. That fix belongs to SCANALYZER.Like.audio, not here — handoff filed 2026-10-30.
+
+## From the SDK/contracts audit
+- **CC-06 / PR-04 wiki stale since the retire commit** — open: regenerating the wiki is `.apk.scripts/wiki.py`, which the remediation coordinator runs for every repo (agents are told not to); nothing else in this repo is stale.
