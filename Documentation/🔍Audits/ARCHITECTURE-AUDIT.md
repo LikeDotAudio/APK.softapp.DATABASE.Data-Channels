@@ -15,7 +15,7 @@ Retired 2026-10-30 (LOOSE-data-channels-router). A pointer repo: README only, no
 ## Scorecard
 | Category | Score (0–3) | Finding |
 |---|---|---|
-| Coupling & Cohesion | 2 | No outward references; the Scanalyzer still symlinks into this retired folder |
+| Coupling & Cohesion | 3 | No outward references; the Scanalyzer's symlink into this folder was removed 2026-10-30 |
 | Boundary Integrity | 3 | Nothing to leak |
 | Duplication Control | 3 | Nothing duplicated |
 | Testing & Contracts | 3 | No contract left to test; the removed `apkos/scanalyzer/channels` topic had no publisher or subscriber |
@@ -24,7 +24,7 @@ Score key: 3 meets the standard · 2 minor gaps · 1 significant gaps · 0 absen
 
 ## Findings
 1. **Good: a clean retirement.** [README](../../README.md) names the decision, the successor (`PODS/POD.THIN/OS/Scanalyzer Devices/display.json`), the real hand-off mechanism (`postMessage {apkos: 'scanalyzer'}`) and the last live commit.
-2. **Dangling inbound symlink.** `SCANALYZER.Like.audio/02_DATABASES/DATABASE.Data-Channels` still points at this folder, so the Scanalyzer tree shows a retired entry. That fix belongs to SCANALYZER.Like.audio, not here — handoff filed 2026-10-30.
+2. **Resolved — inbound symlink.** `SCANALYZER.Like.audio/02_DATABASES/DATABASE.Data-Channels` still points at this folder, so the Scanalyzer tree shows a retired entry. Removed by SCANALYZER.Like.audio on 2026-10-30.
 
 ## From the SDK/contracts audit
 - **CC-06 / PR-04 wiki stale since the retire commit** — open: regenerating the wiki is `.apk.scripts/wiki.py`, which the remediation coordinator runs for every repo (agents are told not to); nothing else in this repo is stale.
