@@ -7,5 +7,5 @@ The principles this code keeps, each pointed at the code that keeps it.
 <!-- wiki:index -->
 | Page | What |
 |---|---|
-| [PRINCIPLES.md](PRINCIPLES.md) | Principles — DATABASE.Data-Channels |
+| [PRINCIPLES.md](PRINCIPLES.md) | Principles — DATABASE.Data-Channels (retired) |
 <!-- /wiki:index -->
