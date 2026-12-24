@@ -8,5 +8,6 @@ How to use it and how it is built.
 | Page | What |
 |---|---|
 | [ARCHITECTURE.md](ARCHITECTURE.md) | Architecture — DATABASE.Data-Channels (retired) |
+| [INTERFACES.md](INTERFACES.md) | APK.softapp.DATABASE.Data-Channels — interfaces and deployment |
 | [SMOKE.md](SMOKE.md) | Smoke test — DATABASE.Data-Channels |
 <!-- /wiki:index -->
