@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This repository is retired. It holds a pointer only. It has no program and no launcher tile.
+This repository is no longer in use. It holds a pointer only. It has no program and no launcher tile.
 
 ## Before you start
 
@@ -10,7 +10,7 @@ The screen that this repository opened is now the Devices screen of the Scanalyz
 
 ## Install and start
 
-There is nothing to install and nothing to start.
+You do not install or start anything.
 
 ## Operate
 
